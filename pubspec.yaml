@@ -1,0 +1,46 @@
+name: tiro_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+
+  # UI & state management
+  provider: ^6.1.2
+  image_picker: ^1.1.2
+
+  # Location — used for "jobs near me" distance sorting
+  geolocator: ^14.0.2
+
+  # Firebase (IMPORTANT: unified modern versions)
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.0
+  firebase_storage: ^12.3.7
+  video_player: ^2.11.1
+  file_picker: ^11.0.2
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.5.5
+
+
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/assets/images/categories/
